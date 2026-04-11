@@ -15,9 +15,9 @@ export default function Navbar() {
           <a href="#chat" className="hover:text-sea-blue transition-colors">Chatbot</a>
           <a href="#articles" className="hover:text-sea-blue transition-colors">Artikel</a>
         </div>
-        <button className="bg-sea-blue text-white px-6 py-2.5 rounded-full font-semibold hover:bg-sea-blue-dark hover:shadow-lg hover:shadow-sea-blue/30 transition-all active:scale-95">
+        {/* <button className="bg-sea-blue text-white px-6 py-2.5 rounded-full font-semibold hover:bg-sea-blue-dark hover:shadow-lg hover:shadow-sea-blue/30 transition-all active:scale-95">
           Coba Sekarang
-        </button>
+        </button> */}
       </div>
     </nav>
   );

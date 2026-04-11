@@ -28,7 +28,7 @@ export default function Detection({ onBack, onNavigateChat }) {
 
     try {
       // Panggil API Backend (pastikan port-nya sesuai dengan uvicorn Anda)
-      const response = await fetch("http://localhost:3001/api/v2/predict/", {
+      const response = await fetch("https://gpl-notification-protection-offered.trycloudflare.com/api/v2/predict/", {
         method: "POST",
         body: formData,
         // CATATAN: Jangan set 'Content-Type' secara manual jika pakai FormData,
