@@ -19,13 +19,7 @@ export default function Articles() {
             <p className="text-slate-500 leading-relaxed text-lg mb-6">
               EyeHealth V2 diciptakan untuk mempermudah skrining awal kesehatan mata secara mandiri. aplikasi ini 100% berfokus pada kecepatan akses, privasi, dan kecerdasan teknologi.
             </p>
-            <div className="flex gap-4">
-              {/* <div className="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-xl"></div> */}
-              <div>
-                <p className="font-bold text-slate-800">Dikembangkan oleh</p>
-                <p className="text-slate-500">Tim AI Engineer & Fathur Rizqi</p>
-              </div>
-            </div>
+            
           </div>
 
           {/* Latest News */}

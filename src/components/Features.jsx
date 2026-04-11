@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Features() {
+export default function Features({ onNavigateChat, onNavigateDetect }) {
   return (
     <section className="py-24 bg-slate-50 relative">
       <div className="container mx-auto px-6">
@@ -32,14 +32,14 @@ export default function Features() {
               Analisis akurat menggunakan model CNN termodifikasi untuk
               mendeteksi anomali pada mata.
             </p>
-            <span className="text-sea-blue font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
+            <span onClick={onNavigateDetect} className="text-sea-blue font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
               Coba Scan Sekarang &rarr;
             </span>
           </div>
 
           {/* Fitur Chatbot */}
           <div
-            id="chat"
+            id="chat" onClick={onNavigateChat}
             className="bg-white p-8 rounded-[2rem] shadow-sm shadow-slate-200/50 border border-slate-100 hover:border-sea-blue-light/50 hover:shadow-2xl hover:shadow-sea-blue/10 transition-all duration-300 transform hover:-translate-y-2 group cursor-pointer"
           >
             <div className="w-14 h-14 bg-gradient-to-br from-sea-blue-light/20 to-sea-blue/10 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 group-hover:rotate-3 transition-transform">
@@ -51,7 +51,7 @@ export default function Features() {
             <p className="text-slate-500 mb-6 leading-relaxed">
               Konsultasi keluhan mata dengan AI pintar.
             </p>
-            <span className="text-sea-blue font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
+            <span  className="text-sea-blue font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
               Mulai Percakapan &rarr;
             </span>
           </div>
